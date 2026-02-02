@@ -15,10 +15,7 @@ app.use(helmet());
 // ✅ only ONCE + with limit + before routes
 app.use(express.json({ limit: "50kb" }));
 
-const allowedOrigins = [
-  "http://localhost:5173",
-  "https://clothshop.vercel.app/",
-];
+const allowedOrigins = ["https://my-stackcart-shop.vercel.app/"];
 
 const corsOptions = {
   origin: function (origin, callback) {
